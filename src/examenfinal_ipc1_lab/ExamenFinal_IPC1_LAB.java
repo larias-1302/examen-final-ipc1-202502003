@@ -1,7 +1,5 @@
 package examenfinal_ipc1_lab;
 
-import java.util.Scanner;
-
 public class ExamenFinal_IPC1_LAB {
     abstract static class ElementoAudio {
         protected String nombre;
@@ -62,7 +60,7 @@ public class ExamenFinal_IPC1_LAB {
             System.out.println("No hay canciones disponibles.");
         }
     }
-
+/*
     public void avanzar() {
         if (cursor != null && cursor.siguiente != null) {
             cursor = cursor.siguiente;
@@ -102,7 +100,7 @@ public class ExamenFinal_IPC1_LAB {
             cursor.siguiente.anterior = cursor.anterior;
             cursor = cursor.siguiente;
         }
-    }
+    }*/
 
         public void mostrarLista() {
             Celda temp = inicio;
@@ -120,26 +118,12 @@ public class ExamenFinal_IPC1_LAB {
         Pista dos = new Pista("Creep", 2, "Radiohead");
         Pista tres = new Pista("Selfless", 4, "The Strokes");
 
-        // Crear lista
         ListaReproduccion sistema = new ListaReproduccion();
 
-        // Agregar canciones
         sistema.insertar(uno);
         sistema.insertar(dos);
         sistema.insertar(tres);
 
-        // Mostrar lista
-        sistema.mostrarLista();
-
-        // Navegacion
-        sistema.avanzar();
-        sistema.avanzar();
-        sistema.retroceder();
-
-        // Eliminar actual
-        sistema.borrarActual();
-
-        // Mostrar final
         sistema.mostrarLista();
     }
 }
