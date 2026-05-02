@@ -60,7 +60,7 @@ public class ExamenFinal_IPC1_LAB {
             System.out.println("No hay canciones disponibles.");
         }
     }
-/*
+
     public void avanzar() {
         if (cursor != null && cursor.siguiente != null) {
             cursor = cursor.siguiente;
@@ -100,7 +100,7 @@ public class ExamenFinal_IPC1_LAB {
             cursor.siguiente.anterior = cursor.anterior;
             cursor = cursor.siguiente;
         }
-    }*/
+    }
 
         public void mostrarLista() {
             Celda temp = inicio;
@@ -124,6 +124,22 @@ public class ExamenFinal_IPC1_LAB {
         sistema.insertar(dos);
         sistema.insertar(tres);
 
+        System.out.println("Lista inicial:");
+        sistema.mostrarLista();
+
+        System.out.println("\nAvanzando...");
+        sistema.avanzar();
+
+        System.out.println("\nAvanzando otra vez...");
+        sistema.avanzar();
+
+        System.out.println("\nRetrocediendo...");
+        sistema.retroceder();
+
+        System.out.println("\nEliminando actual...");
+        sistema.borrarActual();
+
+        System.out.println("\nLista final:");
         sistema.mostrarLista();
     }
 }
